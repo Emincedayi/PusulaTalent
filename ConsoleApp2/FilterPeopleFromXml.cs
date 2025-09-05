@@ -3,7 +3,7 @@ using System.Linq;
 using System.Xml.Linq;
 using System.Text.Json;
 using System.Collections.Generic;
-
+// kodlarımda yorum satırı ile acıklama yaptım hangi kısım ne işe yaradıgını anladıgımı gosterme amaclı
 namespace InterviewSolutions
 {
     public static class FilterPeopleFromXmlSolver
@@ -22,7 +22,7 @@ namespace InterviewSolutions
                 });
             }
 
-            var doc = XDocument.Parse(xmlData);
+            var doc = XDocument.Parse(xmlData);  // xml i parse kullanarak xdocument e ceviviroyr
 
             var people = doc.Descendants("Person")
                             .Select(p => new
@@ -35,9 +35,9 @@ namespace InterviewSolutions
                             })
                             .Where(p => p.Age > 30
                                         && p.Department == "IT"
-                                        && p.Salary > 5000
+                                        && p.Salary > 5000   //burda da if else gibi where kullanılıyor
                                         && p.HireDate < new DateTime(2019, 1, 1))
-                            .OrderBy(p => p.Name)
+                            .OrderBy(p => p.Name)  //buradaki listeleme name e gore sıralanıyor
                             .ToList();
 
             int totalSalary = people.Sum(p => p.Salary);
@@ -49,12 +49,12 @@ namespace InterviewSolutions
             {
                 Names = people.Select(p => p.Name).ToList(),
                 TotalSalary = totalSalary,
-                AverageSalary = (int)avgSalary, // yuvarlama: örneklerde hep tam sayı
+                AverageSalary = (int)avgSalary, 
                 MaxSalary = maxSalary,
                 Count = count
             };
 
-            return JsonSerializer.Serialize(result);
+            return JsonSerializer.Serialize(result); //burada json donuyor xml den gelen kişi bilgilerini.
         }
     }
 }

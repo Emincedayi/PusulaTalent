@@ -7,6 +7,7 @@ namespace InterviewSolutions
     {
         static void Main(string[] args)
         {
+            Console.WriteLine("\n=== Max Increasing Test  ===");
             var input1 = new List<int> { 1, 2, 3, 1, 2 };
             Console.WriteLine(MaxIncreasingSubArraySolver.MaxIncreasingSubArrayAsJson(input1));
 
@@ -23,8 +24,8 @@ namespace InterviewSolutions
             Console.WriteLine(MaxIncreasingSubArraySolver.MaxIncreasingSubArrayAsJson(input5));
 
 
-            // === 2. Soru Testleri ===
-            Console.WriteLine("\n=== Longest Vowel Subsequence ===");
+         
+            Console.WriteLine("\n=== Longest Vowel Subsequence Test ===");
             var words1 = new List<string> { "aeiou", "bcd", "aaa" };
             Console.WriteLine(LongestVowelSubsequenceSolver.LongestVowelSubsequenceAsJson(words1));
 
@@ -40,15 +41,17 @@ namespace InterviewSolutions
             var words5 = new List<string> {  };
             Console.WriteLine(LongestVowelSubsequenceSolver.LongestVowelSubsequenceAsJson(words5));
 
-            // === 3. Soru Testleri ===
-            Console.WriteLine("\n=== Filter People From XML ===");
-            string xml1 = "<People><Person><Name>Ali</Name><Age>35</Age><Department>IT</Department><Salary>6000</Salary><HireDate>2018-06-01</HireDate></Person><Person><Name>Ayşe</Name><Age>28</Age><Department>HR</Department><Salary>4500</Salary><HireDate>2020-04-15</HireDate></Person></People>";
+            
+            Console.WriteLine("\n=== Filter People From XML Test kısmı ===");
+            string xml1 = "<People><Person><Name>Ali</Name><Age>35</Age><Department>IT</Department><Salary>6000</Salary><HireDate>2018-06-01</HireDate>" +
+                "</Person><Person><Name>Ayşe</Name><Age>28</Age><Department>HR</Department><Salary>4500</Salary><HireDate>2020-04-15</HireDate></Person></People>";
             Console.WriteLine(FilterPeopleFromXmlSolver.FilterPeopleFromXml(xml1));
 
             string xml2 = "<People><Person><Name>Mehmet</Name><Age>40</Age><Department>IT</Department><Salary>7500</Salary><HireDate>2017-02-01</HireDate></Person></People>";
             Console.WriteLine(FilterPeopleFromXmlSolver.FilterPeopleFromXml(xml2));
 
-            string xml3 = "<People><Person><Name>Zeynep</Name><Age>45</Age><Department>IT</Department><Salary>9000</Salary><HireDate>2010-01-10</HireDate></Person><Person><Name>Ahmet</Name><Age>50</Age><Department>IT</Department><Salary>8000</Salary><HireDate>2015-05-20</HireDate></Person></People>";
+            string xml3 = "<People><Person><Name>Zeynep</Name><Age>45</Age><Department>IT</Department><Salary>9000</Salary><HireDate>2010-01-10</HireDate>" +
+                "</Person><Person><Name>Ahmet</Name><Age>50</Age><Department>IT</Department><Salary>8000</Salary><HireDate>2015-05-20</HireDate></Person></People>";
             Console.WriteLine(FilterPeopleFromXmlSolver.FilterPeopleFromXml(xml3));
 
             string xml4 = "<People><Person><Name>Fatma</Name><Age>33</Age><Department>Finance</Department><Salary>6000</Salary><HireDate>2018-11-01</HireDate></Person></People>";
@@ -59,10 +62,9 @@ namespace InterviewSolutions
 
 
 
+            Console.WriteLine("\n=== Last Question Test  ===");
 
-
-
-            // Giriş 1
+           
             var employees1 = new List<(string, int, string, decimal, DateTime)>
         {
             ("Ali", 30, "IT", 6000m, new DateTime(2018, 5, 1)),
@@ -71,7 +73,7 @@ namespace InterviewSolutions
         };
             Console.WriteLine(EmployeeAnalysis.FilterEmployees(employees1));
 
-            // Giriş 2
+          
             var employees2 = new List<(string, int, string, decimal, DateTime)>
         {
             ("Mehmet", 26, "Finance", 5000m, new DateTime(2021, 7, 1)),
@@ -79,14 +81,14 @@ namespace InterviewSolutions
         };
             Console.WriteLine(EmployeeAnalysis.FilterEmployees(employees2));
 
-            // Giriş 3
+           
             var employees3 = new List<(string, int, string, decimal, DateTime)>
         {
             ("Burak", 41, "IT", 6000m, new DateTime(2018, 06, 01))
         };
             Console.WriteLine(EmployeeAnalysis.FilterEmployees(employees3));
 
-            // Giriş 4
+           
             var employees4 = new List<(string, int, string, decimal, DateTime)>
         {
             ("Canan", 29, "Finance", 8000m, new DateTime(2019, 9, 1)),
@@ -94,7 +96,7 @@ namespace InterviewSolutions
         };
             Console.WriteLine(EmployeeAnalysis.FilterEmployees(employees4));
 
-            // Giriş 5
+           
             var employees5 = new List<(string, int, string, decimal, DateTime)>
         {
             ("Elif", 27, "Finance", 6500m, new DateTime(2017, 12, 31))

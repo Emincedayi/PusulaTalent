@@ -2,13 +2,13 @@
 using System.Collections.Generic;
 using System.Linq;
 using System.Text.Json;
-
+// kodlarımda yorum satırı ile acıklama yaptım hangi kısım ne işe yaradıgını anladıgımı gosterme amaclı
 namespace InterviewSolutions
 {
     public static class LongestVowelSubsequenceSolver
     {
         private static readonly HashSet<char> Vowels = new HashSet<char> { 'a', 'e', 'i', 'o', 'u' };
-
+        //yukarıda sesli harfler icin hashset tanımladık
         public static string LongestVowelSubsequenceAsJson(List<string> words)
         {
             if (words == null || words.Count == 0)
